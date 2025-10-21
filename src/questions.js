@@ -1,0 +1,14 @@
+const questions = [
+  { id:1, objective: "Diseño - Inicio", question: "¿Cuál es el primer paso al diseñar un material didáctico impreso?", options:[{id:"a",text:"Elegir tipografías llamativas"},{id:"b",text:"Definir objetivos de aprendizaje"},{id:"c",text:"Seleccionar imágenes"}], correct:"b" },
+  { id:2, objective: "Diseño - Estructura", question: "Al estructurar contenidos, ¿qué estrategia pedagógica es preferible?", options:[{id:"a",text:"De lo simple a lo complejo"},{id:"b",text:"Mezclar todos los niveles"},{id:"c",text:"Incluir solo teoría"}], correct:"a" },
+  { id:3, objective: "Diseño - Gráficos", question: "¿Cuál es la función principal de gráficos y esquemas?", options:[{id:"a",text:"Decorar la página"},{id:"b",text:"Sustituir la explicación oral"},{id:"c",text:"Facilitar la comprensión"}], correct:"c" },
+  { id:4, objective: "Finalidad - Propósito", question: "¿Qué debe guiar la selección de contenidos en un material?", options:[{id:"a",text:"La finalidad didáctica"},{id:"b",text:"La moda editorial"},{id:"c",text:"El número de imágenes"}], correct:"a" },
+  { id:5, objective: "Finalidad - Evaluación", question: "Un material orientado a la práctica debe prioritariamente:", options:[{id:"a",text:"Incluir ejercicios y actividades aplicadas"},{id:"b",text:"Solo teoría extensa"},{id:"c",text:"Ser muy visual"}], correct:"a" },
+  { id:6, objective: "Finalidad - Contexto", question: "¿Por qué adaptar un material al contexto del alumnado?", options:[{id:"a",text:"Para aumentar pertinencia y comprensión"},{id:"b",text:"Para reducir costes"},{id:"c",text:"Para traducirlo automáticamente"}], correct:"a" },
+  { id:7, objective: "Criterios - Calidad", question: "¿Qué criterio es esencial al seleccionar un recurso impreso?", options:[{id:"a",text:"Que sea pedagógicamente coherente con objetivos"},{id:"b",text:"Que tenga portada atractiva"},{id:"c",text:"Que sea barato"}], correct:"a" },
+  { id:8, objective: "Criterios - Licencias", question: "Antes de reproducir un material, ¿qué debe verificarse?", options:[{id:"a",text:"La licencia y permisos de uso"},{id:"b",text:"Solo la ortografía"},{id:"c",text:"Que tenga muchas páginas"}], correct:"a" },
+  { id:9, objective: "Criterios - Accesibilidad", question: "¿Por qué es importante la accesibilidad en materiales impresos?", options:[{id:"a",text:"Para que todos los estudiantes puedan acceder al contenido"},{id:"b",text:"Para reducir el número de páginas"},{id:"c",text:"Para hacerlos más caros"}], correct:"a" },
+  { id:10, objective: "Criterios - Sostenibilidad", question: "Un criterio sostenible para materiales impresos es:", options:[{id:"a",text:"Usar papel reciclado y minimizar impresiones"},{id:"b",text:"Imprimir más copias para tener stock"},{id:"c",text:"Usar tintas especiales"}], correct:"a" }
+];
+
+export default questions;
